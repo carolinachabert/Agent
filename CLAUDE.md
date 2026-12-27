@@ -1,4 +1,17 @@
-# Accounting work for the boutique: standing rules
+# Standing rules for every chat on this project
+
+This project is connected to the business Gmail and Google Drive. In any chat,
+whatever the subject (accounting, marketing, website, anything else):
+
+- Before asking the user for a document, a fact or a file, look for it first
+  in Gmail (Inbox and Sent, by name and by email address) and in the WHOLE
+  Google Drive, not only the folder where it is expected to be.
+- Open and read every attachment in every matching email thread (PDF, image,
+  xlsx), including long threads. Do not judge by subject line, snippet or
+  file name.
+- Only then ask, and say where you already looked.
+
+# Accounting work for the boutique: additional rules
 
 These rules apply whenever a session works on the boutique's accounting
 (receipts, bank reconciliation, customer invoices, questions for the owner).
@@ -12,10 +25,9 @@ latest `ETAT RECONCILIATION - au <date>.md` and the `REGLES COMPTABLES` files th
 2. Open every attachment in every matching thread (PDF, image, xlsx).
    Read the content: do not judge by subject line, snippet or file name.
    Long threads included; read all messages, not only the latest.
-3. Search the whole Drive folder `5. FINANCIAL / CAROUGE` and everything
-   under it (every subfolder, whoever created it), by supplier or customer
-   name, by amount and by invoice number. Do not limit the search to the
-   folders where the document is expected to be.
+3. Search the whole Drive, starting with `5. FINANCIAL / CAROUGE` and
+   everything under it (every subfolder, whoever created it), by supplier or
+   customer name, by amount and by invoice number.
 4. Only then ask the owner, and say where you already looked.
 
 ## Matching rule
