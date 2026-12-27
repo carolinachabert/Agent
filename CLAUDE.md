@@ -28,7 +28,19 @@ latest `ETAT RECONCILIATION - au <date>.md` and the `REGLES COMPTABLES` files th
 3. Search the whole Drive, starting with `5. FINANCIAL / CAROUGE` and
    everything under it (every subfolder, whoever created it), by supplier or
    customer name, by amount and by invoice number.
-4. Only then ask the owner, and say where you already looked.
+4. Open every file in the Drive month folder of the payment (and the month
+   before and after), whatever the file is called. File names are unreliable
+   (for example "facture galaxy.pdf" was the Digitec invoice, "80 chf.jpg" a
+   workshop invoice). Scanned PDFs and photos have no searchable text: render
+   them and read the image.
+5. Search under every name the payee can have: the name on the bank line, the
+   trading name, the parent company and the platform (Digitec = Galaxus,
+   WB Creative = Weston Beamor = Domino Trade Counter, Qianao = Provence,
+   Panyu Bao Ge Ya = Bogoria, Mehta Pooja = WE Blue Jewels). Also search by
+   the exact amount and by the date.
+6. Only then say a document is missing or ask the owner, and say where you
+   already looked. Never list a payment as "no document" on the strength of
+   a file-name or title search alone.
 
 ## Matching rule
 - Take the bank statement and match it with invoices. Nothing else.
