@@ -12,8 +12,10 @@ latest `ETAT RECONCILIATION - au <date>.md` and the `REGLES COMPTABLES` files th
 2. Open every attachment in every matching thread (PDF, image, xlsx).
    Read the content: do not judge by subject line, snippet or file name.
    Long threads included; read all messages, not only the latest.
-3. Search the Drive folders `Spending`, `Invoices 2026` (all month folders,
-   `invoices - radom`) and `Customer Invoices`.
+3. Search the whole Drive folder `5. FINANCIAL / CAROUGE` and everything
+   under it (every subfolder, whoever created it), by supplier or customer
+   name, by amount and by invoice number. Do not limit the search to the
+   folders where the document is expected to be.
 4. Only then ask the owner, and say where you already looked.
 
 ## Matching rule
