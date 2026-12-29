@@ -54,6 +54,15 @@ latest `ETAT RECONCILIATION - au <date>.md` and the `REGLES COMPTABLES` files th
 4. Do not trust the payment method or date in the sales register.
 5. If a period could not be checked, say which one. Never write "no trace" or
    assume cash for a period that was not checked.
+6. Take the amount to look for from the invoice PDF itself: the final TOTAL
+   after discount, gift voucher or card surcharge. Never use the subtotal, the
+   sales register or an earlier list of mine.
+7. Before reporting, compare the two leftover lists with each other: invoices
+   without a payment, and payments without an invoice (card, Twint, bank,
+   cash deposit). A card sale carries no customer name, so match on date
+   (the invoice date and up to 7 days around it) and amount. A leftover on
+   each side with a close date and a similar amount is probably the same
+   sale: check the difference against a discount before asking anyone.
 
 ## Matching rule
 - Take the bank statement and match it with invoices. Nothing else.
