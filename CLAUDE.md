@@ -42,6 +42,19 @@ latest `ETAT RECONCILIATION - au <date>.md` and the `REGLES COMPTABLES` files th
    already looked. Never list a payment as "no document" on the strength of
    a file-name or title search alone.
 
+## Before saying a payment is missing
+1. Check that the bank data covers the WHOLE period, from the invoice date to
+   today, with no gap between files. UBS data is split over several exports
+   (CSV and PDF): list the first and last date of each one, and open the one
+   that covers any gap before concluding.
+2. Search the bank by customer name, invoice number, full amount, 50% amount
+   and SumUp payout after fees. Several card sales can be in one payout.
+3. Read the customer's whole email thread for "paid", "transferred", "payé",
+   "virement". A customer saying they paid means keep looking.
+4. Do not trust the payment method or date in the sales register.
+5. If a period could not be checked, say which one. Never write "no trace" or
+   assume cash for a period that was not checked.
+
 ## Matching rule
 - Take the bank statement and match it with invoices. Nothing else.
   Never use the fiduciary's list or any other list as a source of amounts.
